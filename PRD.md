@@ -184,11 +184,13 @@ The move should need new config and deployment files, with little application co
 
 The first local version is split into three full days. This is a tight plan, so unfinished or unclear work moves to the next day.
 
-| Day | Build | I write | Done when |
+| Day | Build | "I write" (now Claude-written, see note) | Done when |
 | --- | --- | --- | --- |
 | 1 | Storage check, project layout on the existing uv setup, Docker Compose with MongoDB, docs sync, vector search | The chunking function | A terminal question returns an answer with a working source link |
 | 2 | Pick 10 evaluation issues first, then index other issues and releases, add the LangGraph agent | The issue search tool | F1–F3 pass |
 | 3 | Go gateway, streaming, in-memory limits, plain HTML page, evaluation script | Input checks in the chat handler | F4–F6 pass on the 10 issues |
+
+> **Note (updated during Day 1):** the "I write" column originally meant Sarang would type this code himself. He's chosen instead to stay in the loop as a learner/reviewer only, without typing code. Claude now writes these parts too, still following "How we build" below — one small step at a time, explained before and after, with Sarang reviewing and explaining concepts back rather than authoring code.
 
 **After day 3:** DynamoDB Local for limits, P1 features, the full 30–50 issue evaluation, README with demo video, then AWS.
 
@@ -197,7 +199,7 @@ The first local version is split into three full days. This is a tight plan, so 
 1. One small step at a time: one file or one function.
 2. Before writing code, explain what it does, why it is needed and where it fits. Wait for my go-ahead.
 3. Keep each change small enough for me to read. Explain the syntax that is new in it, in simple words.
-4. Leave the "I write" part to me. Give the inputs, outputs and a test, then review my code.
+4. The "I write" parts are now written by Claude too (Sarang stays in the loop as learner/reviewer, not typing code). Still give the inputs, outputs and a test for these parts up front, then walk through the written code the same as any other step.
 5. Run and test after each step. Break one thing on purpose so I can read the error.
 6. Ask me to explain the step in my own words. Correct me, then wait for "next".
 7. Commit after each step. I record what I learnt in `NOTES.md`.
