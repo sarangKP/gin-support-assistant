@@ -8,3 +8,12 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Local caches, tools, temp and data (storage rules)
+.cache
+.tools
+.tmp
+data
+
+# Local project memory, not for the public repo
+CLAUDE.md
