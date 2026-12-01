@@ -17,3 +17,6 @@ data
 
 # Local project memory, not for the public repo
 CLAUDE.md
+
+# Secrets, never committed (PRD security rule)
+.env
